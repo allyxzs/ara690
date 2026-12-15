@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo ARA 690 — velocímetro de carro antigo">
+  <rect x="10" y="10" width="220" height="220" rx="28" fill="#3a342c" stroke="#c8b28a" stroke-width="4"/>
+  <circle cx="120" cy="112" r="78" fill="#f4ead2" stroke="#171410" stroke-width="11"/>
+  <g stroke="#3a342c" stroke-width="4">
+    <line x1="62" y1="152" x2="74" y2="140"/>
+    <line x1="52" y1="112" x2="68" y2="112"/>
+    <line x1="120" y1="44" x2="120" y2="60"/>
+    <line x1="188" y1="112" x2="172" y2="112"/>
+    <line x1="178" y1="152" x2="166" y2="140"/>
+  </g>
+  <line x1="120" y1="112" x2="162" y2="66" stroke="#b3542e" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="120" cy="112" r="11" fill="#171410"/>
+  <text x="120" y="158" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#3a342c">km/L</text>
+  <circle cx="66" cy="202" r="8" fill="#e8a13a"/>
+  <text x="132" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="bold" fill="#f2e7c9">ARA 690</text>
+</svg>
